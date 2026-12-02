@@ -1,0 +1,15 @@
+Step1:
+List all the current branches
+
+git branch
+
+Step2:
+Get to the desired branch
+
+git checkout branchname
+
+
+step3:
+Pull the latest changes from Remote repository once ur on ur desired branch
+
+git pull origin main 

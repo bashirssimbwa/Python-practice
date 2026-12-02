@@ -105,3 +105,21 @@ hint: its remote counterpart. If you want to integrate the remote changes,**
 
    - **Incase its just a single file:**
       - echo .hello.py >> .gitignore
+
+**2/12/2026**
+  - **To get to a desired branch and pull the Latest Remote changes**
+    - **step 1: List all the current Local branches**
+      - git branch
+    - **Step 2: Get to the desired branch**
+      - git checkout branchname
+    - **step 3: Pull the latest changes from remote**
+      - git pull origin main
+  
+
+
+
+
+
+
+
+
