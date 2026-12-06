@@ -43,7 +43,7 @@ Development Workflow commands and trouble shooting steps(Typscript  Applications
 
 export { Prisma } from '../../generated/prisma/client';
 
-- **Step 7:** We perform a final pull from the main repo and repeat the process
+- **Step 7: We perform a final pull from the main repo and repeat the process**
   - git pull
   - npm install 
   - mpx prisma generate
