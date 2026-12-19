@@ -114,8 +114,15 @@ hint: its remote counterpart. If you want to integrate the remote changes,**
       - git checkout branchname
     - **step 3: Pull the latest changes from remote**
       - git pull origin main
-  
 
+**19/12/2026**
+  - **Removing an entire sub tree folder in cmd(Working in Vscode)**  
+    - rmdir /s /q _site   or    
+    - rd /s /q _site
+
+      - **rmdir** Removes a directory
+      - **/s** Deletes the entire directory tree
+      - **/q**: Quiet mode; Skips the Are sure(Y/N)? 
 
 
 
