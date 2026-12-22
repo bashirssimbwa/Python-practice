@@ -1,4 +1,4 @@
-## Python-practice & Github Fundamentals(Commads)
+## Python-practice & Github Commands
 Python Fundamentals 
 1. Variables
 2. Conditional Execution
@@ -124,6 +124,16 @@ hint: its remote counterpart. If you want to integrate the remote changes,**
       - **/s** Deletes the entire directory tree
       - **/q**: Quiet mode; Skips the Are sure(Y/N)? 
 
+**22/12/2026**
+   - **Renaming a branch**
+     - git branch -m chore/4-repo-hygiene
+
+  - **Deleting a branch**
+    - **Step 1: First swicth to a different branch**
+        - git switch main
+    - **Step 2: Delete  the Branch**
+        - git branch -d chore/4-rsacqc
+     
 
 
 
