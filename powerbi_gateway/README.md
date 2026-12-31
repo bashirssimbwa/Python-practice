@@ -1,6 +1,6 @@
 # Power BI On-Premises Data Gateway Troubleshooting
 
-**Date:** 31/12/2026  
+**Date:** **31/12/2026**  
 **Issue:** `Ensure "PbiEgwService" is running in the Services control panel` / `Gateway service health check failed.`
 
 ---
